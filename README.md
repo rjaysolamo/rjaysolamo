@@ -34,6 +34,15 @@ I build software with Rust, from backend systems and developer tools to blockcha
 
 Contributor to **Rust Anything**, an open-source project for incrementally porting software to Rust while checking behavioral equivalence against the original implementation.
 
+**Merged pull requests**
+
+- [#2057 — Preserve language-aware numeric identity in case minimization](https://github.com/erkamyaman/rust-anything/pull/2057)
+- [#2055 — Recognize Python numeric wire markers](https://github.com/erkamyaman/rust-anything/pull/2055)
+- [#2054 — Fail closed when known-failures baseline is missing](https://github.com/erkamyaman/rust-anything/pull/2054)
+- [#2051 — Honor options for lifted crate checks](https://github.com/erkamyaman/rust-anything/pull/2051)
+- [#2050 — Detect standard-library named imports in copy analysis](https://github.com/erkamyaman/rust-anything/pull/2050)
+- [#2047 — Reject held-out seeds skipped by known failures](https://github.com/erkamyaman/rust-anything/pull/2047)
+
 - [My Rust Anything contributor page](https://github.com/erkamyaman/rust-anything/tree/contributors/rjaysolamo)
 - [Rust Anything repository](https://github.com/erkamyaman/rust-anything)
 
