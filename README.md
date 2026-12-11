@@ -1,0 +1,40 @@
+# Hi, I'm RJay 👋
+
+**Rust Full-Stack Developer · Web3 & Blockchain Engineer**
+
+I build software with Rust, from backend systems and developer tools to blockchain applications and user-facing products. I care about practical engineering, clear architecture, security, and keeping code maintainable.
+
+## What I work with
+
+- **Languages:** Rust, Solidity
+- **Backend:** APIs, async systems, databases
+- **Frontend:** Dioxus, Rust-native UI
+- **Blockchain:** Solana, EVM, smart contracts
+- **Engineering:** Open source, CI/CD, testing, security
+
+## Featured projects
+
+| Project | Description |
+|---|---|
+| [SUKI](https://github.com/rjaysolamo/SUKI) | A Davao-focused marketplace and delivery platform built with Rust. |
+| [KATANG](https://github.com/rjaysolamo/Katang) | A Rust-native styling, animation, and visual effects toolkit. |
+| [PATINGOG](https://github.com/rjaysolamo/patingog) | A cross-platform mechanical keyboard sound engine built with Rust. |
+| [AOI](https://github.com/rjaysolamo/AOI) | A Solana-focused trading research and paper-trading project. |
+| [AirChainPay](https://github.com/rjaysolamo/airchainpay) | An experiment exploring cryptocurrency transfers over Bluetooth. |
+
+## Open-source contributions
+
+### [Rust Anything](https://github.com/erkamyaman/rust-anything)
+
+Contributor to **Rust Anything**, an open-source project for incrementally porting software to Rust while checking behavioral equivalence against the original implementation.
+
+- [My Rust Anything contributor page](https://github.com/erkamyaman/rust-anything/tree/contributors/rjaysolamo)
+- [Rust Anything repository](https://github.com/erkamyaman/rust-anything)
+
+## Find me
+
+- GitHub: [@rjaysolamo](https://github.com/rjaysolamo)
+
+---
+
+*Building useful software, one Rust project at a time.*
