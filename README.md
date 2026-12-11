@@ -24,6 +24,8 @@ I build software with Rust, from backend systems and developer tools to blockcha
 
 ### [Rust Anything](https://github.com/erkamyaman/rust-anything)
 
+[![Rust Anything: Contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/rjaysolamo/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=rjaysolamo)
+
 <p align="center">
   <a href="https://github.com/erkamyaman/rust-anything/tree/contributors/rjaysolamo">
     <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/rjaysolamo/card-dark.png" width="600" alt="Rust Anything contributor card — RJay Solamo, Rank #31">
