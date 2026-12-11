@@ -31,7 +31,7 @@ I build software with Rust, from backend systems and developer tools to blockcha
     <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/rjaysolamo/card-dark.png" width="600" alt="Rust Anything contributor card — RJay Solamo, Rank #31">
   </a>
   <br>
-  <strong>Contributor · Rank #31</strong>
+  <strong>Contributor · Rank #26</strong>
 </p>
 
 Contributor to **Rust Anything**, an open-source project for incrementally porting software to Rust while checking behavioral equivalence against the original implementation.
