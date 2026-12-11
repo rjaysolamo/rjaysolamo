@@ -39,6 +39,12 @@ Contributor to **Rust Anything**, an open-source project for incrementally porti
 - [My Rust Anything contributor page](https://github.com/erkamyaman/rust-anything/tree/contributors/rjaysolamo)
 - [Rust Anything repository](https://github.com/erkamyaman/rust-anything)
 
+### [RUSH](https://github.com/mirrorworld-universe/rush)
+
+Contributed to the RUSH project, including co-authoring work on its TypeScript SDK.
+
+- [TypeScript Rush SDK contribution](https://github.com/mirrorworld-universe/rush/commit/13bf9c1d2afb2a0f164cb45bb3ada4a862c37c12)
+
 ## Find me
 
 - GitHub: [@rjaysolamo](https://github.com/rjaysolamo)
