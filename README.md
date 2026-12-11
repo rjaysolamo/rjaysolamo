@@ -26,6 +26,14 @@ I build software with Rust, from backend systems and developer tools to blockcha
 
 ### [Rust Anything](https://github.com/erkamyaman/rust-anything)
 
+<p align="center">
+  <a href="https://github.com/erkamyaman/rust-anything/tree/contributors/rjaysolamo">
+    <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/logo.png" width="96" alt="Rust Anything logo">
+  </a>
+  <br>
+  <strong>Contributor · Rank #31</strong>
+</p>
+
 Contributor to **Rust Anything**, an open-source project for incrementally porting software to Rust while checking behavioral equivalence against the original implementation.
 
 - [My Rust Anything contributor page](https://github.com/erkamyaman/rust-anything/tree/contributors/rjaysolamo)
