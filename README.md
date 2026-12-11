@@ -41,6 +41,8 @@ Contributor to **Rust Anything**, an open-source project for incrementally porti
 
 **Rush** is an open-source Rust framework from Sonic Engineering for building **Fully Onchain Games (FOCGs)** and **Autonomous Worlds** on the Sonic SVM ecosystem. It provides an entity-component-system (ECS) model for representing onchain game worlds and their data.
 
+- **Co-author:** [PR #7 — Typescript Rush SDK](https://github.com/mirrorworld-universe/rush/pull/7)
+
 ## Find me
 
 - GitHub: [@rjaysolamo](https://github.com/rjaysolamo)
