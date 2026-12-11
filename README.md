@@ -16,7 +16,6 @@ I build software with Rust, from backend systems and developer tools to blockcha
 
 | Project | Description |
 |---|---|
-| [SUKI](https://github.com/rjaysolamo/SUKI) | A Davao-focused marketplace and delivery platform built with Rust. |
 | [KATANG](https://github.com/rjaysolamo/Katang) | A Rust-native styling, animation, and visual effects toolkit. |
 | [PATINGOG](https://github.com/rjaysolamo/patingog) | A cross-platform mechanical keyboard sound engine built with Rust. |
 | [AOI](https://github.com/rjaysolamo/AOI) | A Solana-focused trading research and paper-trading project. |
