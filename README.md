@@ -41,32 +41,6 @@ Contributor to **Rust Anything**, an open-source project for incrementally porti
 
 **Rush** is an open-source Rust framework from Sonic Engineering for building **Fully Onchain Games (FOCGs)** and **Autonomous Worlds** on the Sonic SVM ecosystem. It provides an entity-component-system (ECS) model for representing onchain game worlds and their data.
 
-**What the project includes:**
-
-- **World model:** Organizes game state into worlds, regions, entities, components, and entity instances.
-- **Declarative blueprints:** Uses TOML blueprint files to describe world structure, entity component types, regions, and initial instances.
-- **Rust workspace:** Separates the core ECS model, manifest, TOML parser, SDK, Solana/SVM integration, key management, and command-line tooling into focused crates.
-- **CLI:** Includes commands for creating projects, deploying a project, configuring RPC/WebSocket endpoints, keypairs, blueprints and storage, and inspecting stored world data.
-- **Solana programs:** Includes the Rush Store and Rush Proxy program crates, with world-management instructions and supporting account, state, instruction, and PDA modules.
-- **SDK integration:** Provides Rust SDK abstractions for authentication and storage, including memory and Solana-backed storage, with a Bevy-facing SDK layer.
-- **Developer workflow:** Includes local/test-validator and onchain storage configuration, project manifests, and examples for defining game worlds.
-
-**My contribution — TypeScript Rush SDK (merged PR #7):**
-
-I co-authored the TypeScript SDK prototype that brought Rush functionality to TypeScript-based game projects. The contribution included:
-
-- A RushSDK entry point and SDK configuration.
-- Session authentication and session-key workflows, including create, validate, and revoke operations.
-- Storage interfaces with in-memory and Solana adapter implementations.
-- World and entity data operations, including create, get, set, delete, and migration paths.
-- Tests and a small web test application to exercise wallet connection, sessions, storage, and transactions.
-
-The PR was merged on December 30, 2024. This describes the scope of that contribution; the TypeScript SDK work was a prototype and should not be mistaken for a claim that every feature is production-ready.
-
-- [Merged pull request #7 — TypeScript Rush SDK](https://github.com/mirrorworld-universe/rush/pull/7)
-- [Co-authored commit](https://github.com/mirrorworld-universe/rush/commit/13bf9c1d2afb2a0f164cb45bb3ada4a862c37c12)
-- [Rush repository](https://github.com/mirrorworld-universe/rush)
-
 ## Find me
 
 - GitHub: [@rjaysolamo](https://github.com/rjaysolamo)
