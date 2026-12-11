@@ -28,7 +28,7 @@ I build software with Rust, from backend systems and developer tools to blockcha
 
 <p align="center">
   <a href="https://github.com/erkamyaman/rust-anything/tree/contributors/rjaysolamo">
-    <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/logo.png" width="96" alt="Rust Anything logo">
+    <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/rjaysolamo/card-dark.png" width="600" alt="Rust Anything contributor card — RJay Solamo, Rank #31">
   </a>
   <br>
   <strong>Contributor · Rank #31</strong>
