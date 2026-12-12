@@ -17,7 +17,7 @@ Presently: `Rust Systems Programming`, `Solana`, `Zero-Knowledge Proof Systems`,
 **Rust ecosystem**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Cargo- Rust?style=for-the-badge&logo=rust&logoColor=white" alt="Cargo">
+  <img src="https://img.shields.io/badge/Cargo-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Cargo">
   <img src="https://img.shields.io/badge/Dioxus-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Dioxus">
   <img src="https://img.shields.io/badge/CPAL-Audio-2D6A4F?style=for-the-badge" alt="CPAL audio">
 </p>
