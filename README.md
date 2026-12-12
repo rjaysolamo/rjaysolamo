@@ -4,6 +4,32 @@ I build practical software with **Rust**, focusing on systems engineering, block
 
 Presently: `Rust Systems Programming`, `Solana`, `Zero-Knowledge Proof Systems`, `Distributed Systems`, `Backend Engineering`, `Cross-Platform Applications`, and `Open-Source Security Reviews`.
 
+## Technology stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Solana">
+  <img src="https://img.shields.io/badge/EVM-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum Virtual Machine">
+  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity">
+  <img src="https://img.shields.io/badge/Ethereum-627EEA?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum">
+</p>
+
+**Rust ecosystem**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Cargo- Rust?style=for-the-badge&logo=rust&logoColor=white" alt="Cargo">
+  <img src="https://img.shields.io/badge/Dioxus-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Dioxus">
+  <img src="https://img.shields.io/badge/CPAL-Audio-2D6A4F?style=for-the-badge" alt="CPAL audio">
+</p>
+
+**Engineering tools**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
+</p>
+
 ## Software Engineering Details 🦀
 
 ```json
