@@ -14,6 +14,25 @@ Presently: `Rust Systems Programming`, `Solana`, `Zero-Knowledge Proof Systems`,
   <img src="https://img.shields.io/badge/Ethereum-627EEA?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum">
 </p>
 
+**Solana development**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Anchor-1A1A1A?style=for-the-badge&logo=anchor&logoColor=white" alt="Anchor framework">
+</p>
+
+**EVM development**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Foundry-1C1C1C?style=for-the-badge&logo=foundry&logoColor=white" alt="Foundry">
+  <img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black" alt="Hardhat">
+</p>
+
+**Decentralized storage**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white" alt="IPFS">
+</p>
+
 **Rust ecosystem**
 
 <p align="left">
@@ -37,9 +56,10 @@ Presently: `Rust Systems Programming`, `Solana`, `Zero-Knowledge Proof Systems`,
   "languages": ["rust", "solidity"],
   "frontend": ["dioxus", "rust-native-ui"],
   "backend": ["rust", "async-systems", "rest-apis"],
-  "blockchain": ["solana", "evm", "smart-contracts"],
+  "blockchain": ["solana", "anchor", "evm", "foundry", "hardhat", "smart-contracts"],
+  "storage": ["ipfs", "cloudflare-r2"],
   "systems": ["systems-programming", "cross-platform-audio", "application-updates"],
-  "infrastructure": ["docker", "github-actions", "cloudflare-r2"],
+  "infrastructure": ["docker", "github-actions"],
   "engineering": ["security-review", "testing", "ci-cd", "open-source"]
 }
 ```
