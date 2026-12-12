@@ -1,24 +1,32 @@
-# Hi, I'm RJay 👋
+# Rust & Web3 Systems Engineering
 
-**Rust Full-Stack Developer · Web3 & Blockchain Engineer**
+I build practical software with **Rust**, focusing on systems engineering, blockchain infrastructure, developer tools, and secure applications.
 
-I build software with Rust, from backend systems and developer tools to blockchain applications and user-facing products. I care about practical engineering, clear architecture, security, and keeping code maintainable.
+Presently: `Rust Systems Programming`, `Solana`, `Zero-Knowledge Proof Systems`, `Distributed Systems`, `Backend Engineering`, `Cross-Platform Applications`, and `Open-Source Security Reviews`.
 
-## What I work with
+## Software Engineering Details 🦀
 
-- **Languages:** Rust, Solidity
-- **Backend:** APIs, async systems, databases
-- **Frontend:** Dioxus, Rust-native UI
-- **Blockchain:** Solana, EVM, smart contracts
-- **Engineering:** Open source, CI/CD, testing, security
+```json
+{
+  "languages": ["rust", "solidity"],
+  "frontend": ["dioxus", "rust-native-ui"],
+  "backend": ["rust", "async-systems", "rest-apis"],
+  "blockchain": ["solana", "evm", "smart-contracts"],
+  "systems": ["systems-programming", "cross-platform-audio", "application-updates"],
+  "infrastructure": ["docker", "github-actions", "cloudflare-r2"],
+  "engineering": ["security-review", "testing", "ci-cd", "open-source"]
+}
+```
 
 ## Featured projects
 
 | Project | Description |
 |---|---|
+| [AOI](https://github.com/rjaysolamo/AOI) | A Rust-based Solana trading-analysis and paper-trading engine. |
 | [KATANG](https://github.com/rjaysolamo/Katang) | A Rust-native styling, animation, and visual effects toolkit. |
 | [PATINGOG](https://github.com/rjaysolamo/patingog) | A cross-platform mechanical keyboard sound engine built with Rust. |
 | [ALIMANGO](https://github.com/rjaysolamo/Alimango) | A pure Rust application update engine focused on secure verification, compatibility, staging, activation, and recovery. |
+| [SUKI](https://github.com/rjaysolamo/Suki) | A Davao marketplace and delivery platform built with a Rust backend and Dioxus mobile app. |
 
 ## Open-source contributions
 
@@ -28,10 +36,10 @@ I build software with Rust, from backend systems and developer tools to blockcha
 
 <p align="center">
   <a href="https://github.com/erkamyaman/rust-anything/tree/contributors/rjaysolamo">
-    <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/rjaysolamo/card-dark.png" width="600" alt="Rust Anything contributor card — RJay Solamo, Rank #31">
+    <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/rjaysolamo/card-dark.png" width="600" alt="Rust Anything contributor card — RJay Solamo">
   </a>
   <br>
-  <strong>Contributor · Rank #26</strong>
+  <strong>Open-source contributor</strong>
 </p>
 
 Contributor to **Rust Anything**, an open-source project for incrementally porting software to Rust while checking behavioral equivalence against the original implementation.
