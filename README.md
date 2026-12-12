@@ -24,6 +24,37 @@ A cross-platform mechanical keyboard sound engine built with Rust. It combines l
 ### [ALIMANGO](https://github.com/rjaysolamo/Alimango)
 A pure Rust application update engine. Its update lifecycle focuses on manifest verification, compatibility checks, staging, activation, and recovery.
 
+## Engineering Profile
+
+```json
+{
+  "languages": ["rust", "solidity"],
+  "frontend": ["dioxus", "rust-native-ui"],
+  "backend": ["rust", "async-systems", "rest-apis"],
+  "blockchain": [
+    "solana",
+    "anchor",
+    "evm",
+    "foundry",
+    "hardhat",
+    "smart-contracts"
+  ],
+  "storage": ["ipfs", "cloudflare-r2"],
+  "systems": [
+    "systems-programming",
+    "cross-platform-audio",
+    "application-updates"
+  ],
+  "infrastructure": ["docker", "github-actions"],
+  "engineering": [
+    "security-review",
+    "testing",
+    "ci-cd",
+    "open-source"
+  ]
+}
+```
+
 ## Open-source contributions
 
 ### [Rust Anything](https://github.com/erkamyaman/rust-anything)
