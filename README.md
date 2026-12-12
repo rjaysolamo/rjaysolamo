@@ -37,7 +37,7 @@ Presently: `Rust Systems Programming`, `Solana`, `Zero-Knowledge Proof Systems`,
 
 <p align="left">
   <img src="https://img.shields.io/badge/Cargo-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Cargo">
-  <img src="https://img.shields.io/badge/Dioxus-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Dioxus">
+  <a href="https://dioxuslabs.com/"><img src="https://raw.githubusercontent.com/DioxusLabs/brand/main/logos/dioxus_color.svg" height="28" alt="Dioxus official logo"></a> <strong>Dioxus</strong>
   <img src="https://img.shields.io/badge/CPAL-Audio-2D6A4F?style=for-the-badge" alt="CPAL audio">
 </p>
 
