@@ -22,11 +22,9 @@ Presently: `Rust Systems Programming`, `Solana`, `Zero-Knowledge Proof Systems`,
 
 | Project | Description |
 |---|---|
-| [AOI](https://github.com/rjaysolamo/AOI) | A Rust-based Solana trading-analysis and paper-trading engine. |
 | [KATANG](https://github.com/rjaysolamo/Katang) | A Rust-native styling, animation, and visual effects toolkit. |
 | [PATINGOG](https://github.com/rjaysolamo/patingog) | A cross-platform mechanical keyboard sound engine built with Rust. |
 | [ALIMANGO](https://github.com/rjaysolamo/Alimango) | A pure Rust application update engine focused on secure verification, compatibility, staging, activation, and recovery. |
-| [SUKI](https://github.com/rjaysolamo/Suki) | A Davao marketplace and delivery platform built with a Rust backend and Dioxus mobile app. |
 
 ## Open-source contributions
 
