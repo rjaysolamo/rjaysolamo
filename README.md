@@ -121,7 +121,7 @@ Contributor to **Rust Anything**, an open-source project for incrementally porti
 ## Find me
 
 - GitHub: [@rjaysolamo](https://github.com/rjaysolamo)
-
+- Linkedin [@Racker Joy Jugalbot](https://www.linkedin.com/in/rjaysolamo/)
 ---
 
 *Building useful software, one Rust project at a time.*
