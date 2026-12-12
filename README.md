@@ -82,9 +82,16 @@ Contributor to **Rust Anything**, an open-source project for incrementally porti
 
 ### [RUSH](https://github.com/mirrorworld-universe/rush)
 
+<p align="center">
+  <img src="https://553765333-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAc3OVVu2Uawc7Gv5AhPR%2Fuploads%2FdQwvR3fxjE05tW1IS1AS%2Frush%20way.png?alt=media&token=3271bca9-5dd6-41b9-86d0-143487e1f984" width="320" alt="Peepo — featured in the official Rush documentation">
+  <br>
+  <em>Peepo loves the Rush way.</em>
+</p>
+
 **Rush** is an open-source Rust framework from Sonic Engineering for building **Fully Onchain Games (FOCGs)** and **Autonomous Worlds** on the Sonic SVM ecosystem. It provides an entity-component-system (ECS) model for representing onchain game worlds and their data.
 
 - **Co-author:** [PR #7 — Typescript Rush SDK](https://github.com/mirrorworld-universe/rush/pull/7)
+- **Official Rush documentation:** [Rush ECS Framework](https://docs.sonicsvm.org/architecture/rush-ecs-framework/introduction)
 
 ## Find me
 
