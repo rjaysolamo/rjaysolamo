@@ -118,12 +118,6 @@ Contributor to **Rust Anything**, an open-source project for incrementally porti
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
 </p>
 
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rjaysolamo&theme=github_dark&show_icons=true" alt="RJay Solamo's GitHub statistics">
-</p>
-
 ## Find me
 
 - GitHub: [@rjaysolamo](https://github.com/rjaysolamo)
