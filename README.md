@@ -57,6 +57,20 @@ A pure Rust application update engine. Its update lifecycle focuses on manifest 
 
 ## Open-source contributions
 
+### [OP Succinct](https://github.com/succinctlabs/op-succinct)
+
+<p align="center">
+  <a href="https://github.com/succinctlabs/op-succinct">
+    <img src="https://avatars.githubusercontent.com/u/112135134?v=4" width="120" alt="Succinct Labs logo">
+  </a>
+</p>
+
+**OP Succinct** brings zero-knowledge validity proofs to OP Stack rollups using Succinct's **SP1 zkVM**. It combines Rust-based proving infrastructure with the Optimism ecosystem to let rollups prove that their state transitions were executed correctly.
+
+- **Contribution:** Improved AltDA commitment caching by checking the preimage key-value store before requesting a commitment from the DA server, avoiding redundant requests for already-resolved hints.
+- **Original PR:** [#1074 — Cache resolved commitments before fetching](https://github.com/succinctlabs/op-succinct/pull/1074)
+- **Merged upstream:** The maintainer cherry-picked both commits from #1074 into [#1075](https://github.com/succinctlabs/op-succinct/pull/1075), which was merged. The original PR was closed as superseded by #1075.
+
 ### [Rust Anything](https://github.com/erkamyaman/rust-anything)
 
 [![Rust Anything: Contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/rjaysolamo/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=rjaysolamo)
