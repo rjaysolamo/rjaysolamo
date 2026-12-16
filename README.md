@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://raw.githubusercontent.com/rjaysolamo/Katang/main/assets/katang-demo.mp4">
+    <img src="https://raw.githubusercontent.com/rjaysolamo/Katang/main/assets/katang-preview.jpg" width="100%" alt="KATANG — Rust-native styling, animation, 2D/3D transforms, and visual effects demo">
+  </a>
+</p>
+
 # RUST SYSTEMS ENGINEER
 
 **Web3 · Blockchain Infrastructure · Open Source**
@@ -17,14 +23,6 @@ I build practical software with **Rust**, from cross-platform applications and d
 
 ### [KATANG](https://github.com/rjaysolamo/Katang)
 A Rust-native toolkit for styling, animation, 2D/3D transforms, motion, and visual effects. Built as a modular Rust workspace, with an emphasis on reusable primitives and integration with Rust application interfaces.
-
-<p align="center">
-  <a href="https://github.com/rjaysolamo/Katang">
-    <video src="https://raw.githubusercontent.com/rjaysolamo/Katang/main/assets/katang-demo.mp4" width="100%" controls muted playsinline>
-      KATANG visual demo
-    </video>
-  </a>
-</p>
 
 ### [PATINGOG](https://github.com/rjaysolamo/patingog)
 
