@@ -34,9 +34,45 @@ A cross-platform mechanical keyboard sound engine built with Rust. It combines l
 {
   "languages": ["rust", "solidity", "typescript", "javascript"],
   "frontend": ["dioxus", "rust-native-ui"],
-  "backend": ["rust", "async-systems", "rest-apis"],
+  "backend": [
+    "rust",
+    "async-systems",
+    "rest-apis",
+    "axum",
+    "tokio",
+    "tower",
+    "hyper",
+    "reqwest",
+    "serde",
+    "middleware",
+    "api-design"
+  ],
+  "error_handling": [
+    "rust-result",
+    "anyhow",
+    "error-propagation",
+    "error-context",
+    "error-recovery",
+    "fail-closed-validation",
+    "input-validation"
+  ],
+  "database": [
+    "sqlx",
+    "postgresql",
+    "mariadb",
+    "database-migrations",
+    "connection-pooling",
+    "transactions"
+  ],
+  "observability": [
+    "tracing",
+    "structured-logging",
+    "metrics",
+    "diagnostics",
+    "health-checks"
+  ],
   "blockchain": [
-    "solana"
+    "solana",
     "anchor",
     "evm",
     "foundry",
@@ -47,14 +83,25 @@ A cross-platform mechanical keyboard sound engine built with Rust. It combines l
   "systems": [
     "systems-programming",
     "cross-platform-audio",
-    "application-updates"
+    "application-updates",
+    "memory-safety",
+    "concurrency"
   ],
-  "infrastructure": ["docker", "github-actions"],
+  "infrastructure": [
+    "docker",
+    "github-actions",
+    "continuous-integration",
+    "deployment",
+    "environment-configuration"
+  ],
   "engineering": [
     "security-review",
     "testing",
+    "unit-testing",
+    "integration-testing",
     "ci-cd",
-    "open-source"
+    "open-source",
+    "code-review"
   ]
 }
 ```
