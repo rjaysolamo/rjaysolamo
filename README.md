@@ -18,11 +18,23 @@ I build practical software with **Rust**, from cross-platform applications and d
 ### [KATANG](https://github.com/rjaysolamo/Katang)
 A Rust-native toolkit for styling, animation, 2D/3D transforms, motion, and visual effects. Built as a modular Rust workspace, with an emphasis on reusable primitives and integration with Rust application interfaces.
 
-### [PATINGOG](https://github.com/rjaysolamo/patingog)
-A cross-platform mechanical keyboard sound engine built with Rust. It combines low-latency audio playback with configurable sound profiles, device handling, and a desktop interface.
+<p align="center">
+  <a href="https://github.com/rjaysolamo/Katang">
+    <video src="https://raw.githubusercontent.com/rjaysolamo/Katang/main/assets/katang-demo.mp4" width="100%" controls muted playsinline>
+      KATANG visual demo
+    </video>
+  </a>
+</p>
 
-### [ALIMANGO](https://github.com/rjaysolamo/Alimango)
-A pure Rust application update engine. Its update lifecycle focuses on manifest verification, compatibility checks, staging, activation, and recovery.
+### [PATINGOG](https://github.com/rjaysolamo/patingog)
+
+<p align="center">
+  <a href="https://github.com/rjaysolamo/patingog">
+    <img src="https://raw.githubusercontent.com/rjaysolamo/patingog/main/assets/patingog-logo.svg" width="180" alt="PATINGOG logo">
+  </a>
+</p>
+
+A cross-platform mechanical keyboard sound engine built with Rust. It combines low-latency audio playback with configurable sound profiles, device handling, and a desktop interface.
 
 ## Engineering Profile
 
