@@ -32,11 +32,11 @@ A cross-platform mechanical keyboard sound engine built with Rust. It combines l
 
 ```json
 {
-  "languages": ["rust", "solidity"],
+  "languages": ["rust", "solidity", "typescript", "javascript"],
   "frontend": ["dioxus", "rust-native-ui"],
   "backend": ["rust", "async-systems", "rest-apis"],
   "blockchain": [
-    "solana",
+    "solana"
     "anchor",
     "evm",
     "foundry",
