@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://raw.githubusercontent.com/rjaysolamo/Katang/main/assets/katang-demo.mp4">
-    <img src="https://raw.githubusercontent.com/rjaysolamo/Katang/main/assets/katang-preview.jpg" width="100%" alt="KATANG — Rust-native styling, animation, 2D/3D transforms, and visual effects demo">
-  </a>
-</p>
-
 # RUST SYSTEMS ENGINEER
 
 **Web3 · Blockchain Infrastructure · Open Source**
