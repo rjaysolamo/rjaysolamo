@@ -28,11 +28,6 @@ A Rust-native toolkit for styling, animation, 2D/3D transforms, motion, and visu
 
 ### [PATINGOG](https://github.com/rjaysolamo/patingog)
 
-<p align="center">
-  <a href="https://github.com/rjaysolamo/patingog">
-    <img src="https://raw.githubusercontent.com/rjaysolamo/patingog/main/assets/patingog-logo.svg" width="180" alt="PATINGOG logo">
-  </a>
-</p>
 
 <p align="center">
   <a href="https://github.com/rjaysolamo/patingog">
