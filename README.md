@@ -34,6 +34,12 @@ A Rust-native toolkit for styling, animation, 2D/3D transforms, motion, and visu
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/rjaysolamo/patingog">
+    <img src="https://raw.githubusercontent.com/rjaysolamo/patingog/main/assets/patingog.jpeg" width="600" alt="PATINGOG mechanical keyboard sound engine preview">
+  </a>
+</p>
+
 A cross-platform mechanical keyboard sound engine built with Rust. It combines low-latency audio playback with configurable sound profiles, device handling, and a desktop interface.
 
 ## Engineering Profile
