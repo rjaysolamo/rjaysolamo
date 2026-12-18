@@ -1,6 +1,6 @@
 # RUST SYSTEMS ENGINEER
 
-**Web3 · Blockchain Infrastructure · Open Source**
+**Web3 · Blockchain Infrastructure · CI/CD & Pipeline Engineering · Open Source**
 
 I build practical software with **Rust**, from cross-platform applications and developer tools to blockchain infrastructure. My focus is on clear architecture, secure behavior, reliable execution, and maintainable code.
 
@@ -11,7 +11,7 @@ I build practical software with **Rust**, from cross-platform applications and d
 - Zero-knowledge proof systems and cryptographic infrastructure
 - Distributed systems and execution correctness
 - Cross-platform applications and Rust-native interfaces
-- Security-focused code review, testing, and CI
+- CI/CD and pipeline engineering: automated builds, quality gates, testing, release workflows, and deployment automation\n- Security-focused code review, testing, and reliable delivery
 
 ## Featured projects
 
