@@ -28,83 +28,15 @@ https://github.com/user-attachments/assets/20514d7e-c2ff-4bf7-b6a0-c8d76e51171c
 
 A cross-platform mechanical keyboard sound engine built with Rust. It combines low-latency audio playback with configurable sound profiles, device handling, and a desktop interface.
 
-## Engineering Profile
+## Technical Skills
 
-```json
-{
-  "languages": ["rust", "solidity", "typescript", "javascript"],
-  "frontend": ["dioxus", "rust-native-ui"],
-  "backend": [
-    "rust",
-    "async-systems",
-    "rest-apis",
-    "axum",
-    "tokio",
-    "tower",
-    "hyper",
-    "reqwest",
-    "serde",
-    "middleware",
-    "api-design"
-  ],
-  "error_handling": [
-    "rust-result",
-    "anyhow",
-    "error-propagation",
-    "error-context",
-    "error-recovery",
-    "fail-closed-validation",
-    "input-validation"
-  ],
-  "database": [
-    "sqlx",
-    "postgresql",
-    "mariadb",
-    "database-migrations",
-    "connection-pooling",
-    "transactions"
-  ],
-  "observability": [
-    "tracing",
-    "structured-logging",
-    "metrics",
-    "diagnostics",
-    "health-checks"
-  ],
-  "blockchain": [
-    "solana",
-    "anchor",
-    "evm",
-    "foundry",
-    "hardhat",
-    "smart-contracts"
-  ],
-  "storage": ["ipfs", "cloudflare-r2"],
-  "systems": [
-    "systems-programming",
-    "cross-platform-audio",
-    "application-updates",
-    "memory-safety",
-    "concurrency"
-  ],
-  "infrastructure": [
-    "docker",
-    "github-actions",
-    "continuous-integration",
-    "deployment",
-    "environment-configuration"
-  ],
-  "engineering": [
-    "security-review",
-    "testing",
-    "unit-testing",
-    "integration-testing",
-    "ci-cd",
-    "open-source",
-    "code-review"
-  ]
-}
-```
+- **Languages:** Rust, Solidity, TypeScript, JavaScript
+- **Frontend & Applications:** Dioxus, Rust-native UI, cross-platform applications
+- **Backend & Systems:** Axum, Tokio, async systems, REST APIs, systems programming
+- **Databases & Storage:** SQLx, PostgreSQL, MariaDB, IPFS, Cloudflare R2
+- **Blockchain & Web3:** Solana, Anchor, EVM, Foundry, Hardhat, smart contracts
+- **Infrastructure & DevOps:** Docker, GitHub Actions, CI/CD, deployment automation
+- **Engineering Practices:** API design, security-focused development, testing, debugging, code review, open-source contributions
 
 ## Open-source contributions
 
