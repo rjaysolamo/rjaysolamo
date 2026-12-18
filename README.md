@@ -28,15 +28,66 @@ https://github.com/user-attachments/assets/20514d7e-c2ff-4bf7-b6a0-c8d76e51171c
 
 A cross-platform mechanical keyboard sound engine built with Rust. It combines low-latency audio playback with configurable sound profiles, device handling, and a desktop interface.
 
-## Technical Skills
+## Engineering Profile
 
-- **Languages:** Rust, Solidity, TypeScript, JavaScript
-- **Frontend & Applications:** Dioxus, Rust-native UI, cross-platform applications
-- **Backend & Systems:** Axum, Tokio, async systems, REST APIs, systems programming
-- **Databases & Storage:** SQLx, PostgreSQL, MariaDB, IPFS, Cloudflare R2
-- **Blockchain & Web3:** Solana, Anchor, EVM, Foundry, Hardhat, smart contracts
-- **Infrastructure & DevOps:** Docker, GitHub Actions, CI/CD, deployment automation
-- **Engineering Practices:** API design, security-focused development, testing, debugging, code review, open-source contributions
+```json
+{
+  "languages": ["rust", "solidity", "typescript", "javascript"],
+  "frontend": ["dioxus", "rust-native-ui"],
+  "backend": [
+    "axum",
+    "tokio",
+    "tower",
+    "hyper",
+    "reqwest",
+    "serde",
+    "async-systems",
+    "rest-apis",
+    "api-design"
+  ],
+  "database": [
+    "sqlx",
+    "postgresql",
+    "mariadb",
+    "migrations",
+    "transactions"
+  ],
+  "observability": [
+    "tracing",
+    "structured-logging",
+    "metrics",
+    "diagnostics"
+  ],
+  "blockchain": [
+    "solana",
+    "anchor",
+    "evm",
+    "foundry",
+    "hardhat",
+    "smart-contracts"
+  ],
+  "storage": ["ipfs", "cloudflare-r2"],
+  "systems": [
+    "systems-programming",
+    "cross-platform-audio",
+    "application-updates",
+    "concurrency"
+  ],
+  "infrastructure": [
+    "docker",
+    "github-actions",
+    "ci-cd",
+    "deployment"
+  ],
+  "engineering": [
+    "security-focused-development",
+    "input-validation",
+    "testing",
+    "code-review",
+    "open-source"
+  ]
+}
+```
 
 ## Open-source contributions
 
