@@ -30,15 +30,19 @@ A cross-platform mechanical keyboard sound engine built with Rust. It combines l
 
 ## Engineering Profile
 
-**Languages:** Rust, Solidity, TypeScript, JavaScript  
-**Frontend:** Next.js, React, Dioxus, Rust-native UI  
-**Backend:** Axum, Tokio, Tower, Hyper, REST APIs  
-**Databases:** PostgreSQL, MariaDB, SQLx  
-**Blockchain:** Solana, Anchor, EVM, Foundry, Hardhat  
-**Observability:** Tracing, Structured Logging, Metrics  
-**Systems:** Systems Programming, Concurrency, Cross-platform Development  
-**Infrastructure:** Docker, GitHub Actions, CI/CD  
-**Engineering:** Security-focused Development, Testing, Code Review, Open Source
+```json
+{
+  "languages": ["rust", "solidity", "typescript", "javascript"],
+  "frontend": ["next.js", "react", "dioxus", "rust-native-ui"],
+  "backend": ["axum", "tokio", "tower", "hyper", "rest-apis"],
+  "databases": ["postgresql", "mariadb", "sqlx"],
+  "blockchain": ["solana", "anchor", "evm", "foundry", "hardhat"],
+  "observability": ["tracing", "structured-logging", "metrics"],
+  "systems": ["systems-programming", "concurrency", "cross-platform-development"],
+  "infrastructure": ["docker", "github-actions", "ci-cd"],
+  "engineering": ["security-focused-development", "testing", "code-review", "open-source"]
+}
+```
 
 ## Open-source contributions
 
