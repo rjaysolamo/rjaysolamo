@@ -30,64 +30,15 @@ A cross-platform mechanical keyboard sound engine built with Rust. It combines l
 
 ## Engineering Profile
 
-```json
-{
-  "languages": ["rust", "solidity", "typescript", "javascript"],
-  "frontend": ["dioxus", "rust-native-ui"],
-  "backend": [
-    "axum",
-    "tokio",
-    "tower",
-    "hyper",
-    "reqwest",
-    "serde",
-    "async-systems",
-    "rest-apis",
-    "api-design"
-  ],
-  "database": [
-    "sqlx",
-    "postgresql",
-    "mariadb",
-    "migrations",
-    "transactions"
-  ],
-  "observability": [
-    "tracing",
-    "structured-logging",
-    "metrics",
-    "diagnostics"
-  ],
-  "blockchain": [
-    "solana",
-    "anchor",
-    "evm",
-    "foundry",
-    "hardhat",
-    "smart-contracts"
-  ],
-  "storage": ["ipfs", "cloudflare-r2"],
-  "systems": [
-    "systems-programming",
-    "cross-platform-audio",
-    "application-updates",
-    "concurrency"
-  ],
-  "infrastructure": [
-    "docker",
-    "github-actions",
-    "ci-cd",
-    "deployment"
-  ],
-  "engineering": [
-    "security-focused-development",
-    "input-validation",
-    "testing",
-    "code-review",
-    "open-source"
-  ]
-}
-```
+**Languages:** Rust, Solidity, TypeScript, JavaScript  
+**Frontend:** Next.js, React, Dioxus, Rust-native UI  
+**Backend:** Axum, Tokio, Tower, Hyper, REST APIs  
+**Databases:** PostgreSQL, MariaDB, SQLx  
+**Blockchain:** Solana, Anchor, EVM, Foundry, Hardhat  
+**Observability:** Tracing, Structured Logging, Metrics  
+**Systems:** Systems Programming, Concurrency, Cross-platform Development  
+**Infrastructure:** Docker, GitHub Actions, CI/CD  
+**Engineering:** Security-focused Development, Testing, Code Review, Open Source
 
 ## Open-source contributions
 
