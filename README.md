@@ -32,15 +32,58 @@ A cross-platform mechanical keyboard sound engine built with Rust. It combines l
 
 ```json
 {
-  "languages": ["rust", "solidity", "typescript", "javascript"],
-  "frontend": ["next.js", "react", "dioxus", "rust-native-ui"],
-  "backend": ["axum", "tokio", "tower", "hyper", "rest-apis"],
-  "databases": ["postgresql", "mariadb", "sqlx"],
-  "blockchain": ["solana", "anchor", "evm", "foundry", "hardhat"],
-  "observability": ["tracing", "structured-logging", "metrics"],
-  "systems": ["systems-programming", "concurrency", "cross-platform-development"],
-  "infrastructure": ["docker", "github-actions", "ci-cd"],
-  "engineering": ["security-focused-development", "testing", "code-review", "open-source"]
+  "languages": [
+    "Rust",
+    "Solidity",
+    "TypeScript",
+    "JavaScript"
+  ],
+  "frontend": [
+    "Next.js",
+    "React",
+    "Dioxus",
+    "Rust-native UI"
+  ],
+  "backend": [
+    "Axum",
+    "Tokio",
+    "Tower",
+    "Hyper",
+    "REST APIs"
+  ],
+  "databases": [
+    "PostgreSQL",
+    "MariaDB",
+    "SQLx"
+  ],
+  "blockchain": [
+    "Solana",
+    "Anchor",
+    "EVM",
+    "Foundry",
+    "Hardhat"
+  ],
+  "observability": [
+    "Tracing",
+    "Structured Logging",
+    "Metrics"
+  ],
+  "systems": [
+    "Systems Programming",
+    "Concurrency",
+    "Cross-platform Development"
+  ],
+  "infrastructure": [
+    "Docker",
+    "GitHub Actions",
+    "CI/CD"
+  ],
+  "engineering": [
+    "Security-focused Development",
+    "Testing",
+    "Code Review",
+    "Open Source"
+  ]
 }
 ```
 
