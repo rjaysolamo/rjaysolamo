@@ -13,20 +13,7 @@ I build practical software with **Rust**, from cross-platform applications and d
 - Cross-platform applications and Rust-native interfaces
 - CI/CD and pipeline engineering: automated builds, quality gates, testing, release workflows, and deployment automation\n- Security-focused code review, testing, and reliable delivery
 
-## Featured projects
 
-### [KATANG](https://github.com/rjaysolamo/Katang)
-
-https://github.com/user-attachments/assets/24cd9a15-86c7-4ed7-97ce-59949f9eaf19
-
-
-A Rust-native toolkit for styling, animation, 2D/3D transforms, motion, and visual effects. Built as a modular Rust workspace, with an emphasis on reusable primitives and integration with Rust application interfaces.
-
-### [PATINGOG](https://github.com/rjaysolamo/patingog)
-
-https://github.com/user-attachments/assets/20514d7e-c2ff-4bf7-b6a0-c8d76e51171c
-
-A cross-platform mechanical keyboard sound engine built with Rust. It combines low-latency audio playback with configurable sound profiles, device handling, and a desktop interface.
 
 ## Engineering Profile
 
