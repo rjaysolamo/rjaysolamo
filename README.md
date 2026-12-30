@@ -1,6 +1,6 @@
-![RUST SYSTEMS ENGINEER](https://img.shields.io/badge/RUST%20SYSTEMS%20ENGINEER-F97316?style=for-the-badge&labelColor=161B22)
+**RUST SYSTEMS ENGINEER**
 
-![Web3](https://img.shields.io/badge/Web3-9945FF?style=flat-square) ![Blockchain Infrastructure](https://img.shields.io/badge/Blockchain%20Infrastructure-14F195?style=flat-square&labelColor=161B22) ![CI/CD & Pipeline Engineering](https://img.shields.io/badge/CI%2FCD%20%26%20Pipeline%20Engineering-38BDF8?style=flat-square&labelColor=161B22) ![Open Source](https://img.shields.io/badge/Open%20Source-F97316?style=flat-square)
+**Web3 · Blockchain Infrastructure · CI/CD & Pipeline Engineering · Open Source**
 
 I build practical software with **Rust**, from cross-platform applications and developer tools to blockchain infrastructure. My focus is on clear architecture, secure behavior, reliable execution, and maintainable code.
 
