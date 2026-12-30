@@ -1,6 +1,6 @@
-# RUST SYSTEMS ENGINEER
+<h1><span style="color:#F97316;">RUST SYSTEMS ENGINEER</span></h1>
 
-**Web3 · Blockchain Infrastructure · CI/CD & Pipeline Engineering · Open Source**
+<p><strong><span style="color:#9945FF;">Web3</span> · <span style="color:#14F195;">Blockchain Infrastructure</span> · <span style="color:#38BDF8;">CI/CD &amp; Pipeline Engineering</span> · <span style="color:#F97316;">Open Source</span></strong></p>
 
 I build practical software with **Rust**, from cross-platform applications and developer tools to blockchain infrastructure. My focus is on clear architecture, secure behavior, reliable execution, and maintainable code.
 
