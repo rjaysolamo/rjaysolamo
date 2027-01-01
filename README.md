@@ -20,15 +20,12 @@ I build practical software with **Rust**, from cross-platform applications and d
 ```json
 {
   "languages": [
-    "Rust",
-    "Solidity",
     "TypeScript",
     "JavaScript"
   ],
   "frontend": [
     "Next.js",
     "React",
-    "Dioxus",
     "Rust-native UI"
   ],
   "backend": [
@@ -43,13 +40,6 @@ I build practical software with **Rust**, from cross-platform applications and d
     "MariaDB",
     "SQLx"
   ],
-  "blockchain": [
-    "Solana",
-    "Anchor",
-    "EVM",
-    "Foundry",
-    "Hardhat"
-  ],
   "observability": [
     "Tracing",
     "Structured Logging",
@@ -61,8 +51,6 @@ I build practical software with **Rust**, from cross-platform applications and d
     "Cross-platform Development"
   ],
   "infrastructure": [
-    "Docker",
-    "GitHub Actions",
     "CI/CD"
   ],
   "engineering": [
