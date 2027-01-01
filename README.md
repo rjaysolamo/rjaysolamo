@@ -74,6 +74,16 @@ I build practical software with **Rust**, from cross-platform applications and d
 }
 ```
 
+
+## Achievements
+
+🏆 **Mindanao AI & Blockchain Champion** — Champion
+
+🥈 **Base Batches Mindanao** — 2nd Place
+
+🥉 **Sui Mindanao** — 3rd Place
+
+
 ## Open-source contributions
 
 ### [OP Succinct](https://github.com/succinctlabs/op-succinct)
