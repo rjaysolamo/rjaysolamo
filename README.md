@@ -15,54 +15,6 @@ I build practical software with **Rust**, from cross-platform applications and d
 
 
 
-## Engineering Profile
-
-```json
-{
-  "languages": [
-    "TypeScript",
-    "JavaScript"
-  ],
-  "frontend": [
-    "Next.js",
-    "React",
-    "Rust-native UI"
-  ],
-  "backend": [
-    "Axum",
-    "Tokio",
-    "Tower",
-    "Hyper",
-    "REST APIs"
-  ],
-  "databases": [
-    "PostgreSQL",
-    "MariaDB",
-    "SQLx"
-  ],
-  "observability": [
-    "Tracing",
-    "Structured Logging",
-    "Metrics"
-  ],
-  "systems": [
-    "Systems Programming",
-    "Concurrency",
-    "Cross-platform Development"
-  ],
-  "infrastructure": [
-    "CI/CD"
-  ],
-  "engineering": [
-    "Security-focused Development",
-    "Testing",
-    "Code Review",
-    "Open Source"
-  ]
-}
-```
-
-
 ## Achievements
 
 🏆 **Mindanao AI & Blockchain Champion** — Champion
